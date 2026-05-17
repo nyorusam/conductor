@@ -1,0 +1,14 @@
+{
+  "name": "conductor",
+  "version": "1.0.0",
+  "description": "Agentic session conductor for parallel CLI code generation on Windows",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node index.js --demo"
+  },
+  "keywords": ["agent", "conductor", "code-generation", "cli", "orchestrator"],
+  "author": "nyorusam",
+  "license": "MIT"
+}
